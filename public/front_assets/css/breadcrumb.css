@@ -1,0 +1,47 @@
+.hero-breadcrumb {
+    background-color: var(--nepalibnb-light-gray);
+    padding: 10px 0;
+}
+
+.breadcrumb-nav {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.breadcrumb-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    margin: 0;
+}
+
+.breadcrumb-list li {
+    font-size: 14px;
+    color: var(--nepalibnb-text-gray);
+    display: flex;
+    align-items: center;
+}
+
+.breadcrumb-list li:after {
+    content: "›";
+    margin: 0 8px;
+    color: var(--nepalibnb-text-gray);
+    font-weight: 600;
+}
+
+.breadcrumb-list li:last-child:after {
+    content: "";
+}
+
+.breadcrumb-list li a {
+    color: var(--nepalibnb-primary);
+    text-decoration: none;
+    transition: var(--nepalibnb-transition);
+}
+
+.breadcrumb-list li a:hover {
+    color: var(--nepalibnb-secondary);
+}
